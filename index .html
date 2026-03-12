@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>projet</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='messtyles.css'>
+    <script src='Mescontroles.js'></script>
+</head>
+<body>
+    <h1>Extreme gym</h1>
+    <form  onload="inidate()" onsubmit="return verif()" >
+        <fieldset>
+            <legend>
+                information personelle
+            </legend>
+            <div>
+                <label for="pseudo">
+                    pseudo :
+                </label>
+                <input type="text" name="" id="pseudo">
+            </div>
+            <div>
+                <label for="email">Email : </label>
+                <input type="text" name="" id="email">
+            </div>
+            <div>
+                <label for="password">Mot de passe : </label>
+                <input type="text" name="" id="password">
+            </div>
+        </fieldset>
+        <fieldset>
+                <label for="select">Les offre :</label>
+            <select name="" id="select">
+                <option value="">choissir un offre</option>
+                <option value="">bodybuilding</option>
+                <option value="">haymana</option>
+                <option value="">kickboxing</option>
+                <option value="">KICK A LA HAYMANA</option>
+            </select>
+            </div>
+            <div id="hammadi">
+                <label for="">Periode : </label>
+                <label for="op1">3 mois</label>
+                <input type="radio" name="1" id="op1">
+                <label for="op2">6 mois </label>
+                <input type="radio" name="1" id="op2">
+                <label for="op3">9 mois </label>
+                <input type="radio" name="1" id="op3">
+                <label for="op4">12 mois</label>
+                <input type="radio" name="1" id="op4">
+            </div>
+            <div>
+                <label for="">nos option :</label>
+                <input type="checkbox" name="2" id="chk1">
+                <label for="chk1">coach priver</label>
+                <input type="checkbox" name="2" id="chk2">
+                <label for="chk2">piscine</label>
+            </div>
+            <div>
+                <label for="">Quantiter 1 :</label>
+                <input type="button" value="+" onclick="plus('q1')">
+                <input type="text" value="0" name="q1" id="q1" readonly>
+                <input type="button" value="-" onclick="moins('q1')">
+            </div>
+            <div>
+                <label for="">Quantiter 2 :</label>
+                <input type="button" value="+" onclick="plus('q2')">
+                <input type="text" value="0" name="q2" id="q2" readonly>
+                <input type="button" value="-" onclick="moins('q2')">
+            </div>
+        </fieldset>
+        <fieldset>
+            <div id="3abdelsami3">
+                <input type="submit" value="valider">
+                <input type="reset" value="annuler">
+            </div>
+
+        </fieldset>
+        
+        
+    </form>
+    <form action="" onload="inidate()">
+       <fieldset>
+        <div id="taraji">
+            <label for="d" >date d'inscription : </label>
+            <input type="text" id="yyyy">
+            <label for="" class="a">/</label>
+            <input type="text" class="a"id="mm">
+            <label for="" class="a">/</label>
+            <input type="text" id="jj">
+        </div>
+       </fieldset>
+    </form>
+</body>
+</html>

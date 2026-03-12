@@ -1,0 +1,21 @@
+h1{text-align: center;}
+fieldset{margin: auto;
+width: 500px;
+padding: 10px;}
+label{
+    display: inline-block;
+    width: 120px;
+}
+#hammadi label{
+    width: fit-content;
+}
+#q1, #q2{
+    width: 30px;
+}
+#taraji input{
+    width: 30px;
+    
+}
+.a{
+    width: 10px;
+}
